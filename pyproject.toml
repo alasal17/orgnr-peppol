@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
-authors = [{ name = "Anez", email = "post@anez.no" }]
+authors = [{ name = "Anez", email = "salam@anez.no" }]
 keywords = ["norway", "orgnr", "brreg", "peppol", "ehf", "e-invoicing"]
 classifiers = [
     "Development Status :: 4 - Beta",
