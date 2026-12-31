@@ -16,6 +16,7 @@ Changed:
 
 Added:
 - `--json` and `--version`, `main_unit`, and type information (`py.typed`).
+- A weekly check against the live registries (`tests/live.py`), and a secret scan of the git history.
 
 ## 0.1.0 (not released)
 

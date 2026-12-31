@@ -8,6 +8,9 @@ pip install git+https://github.com/alasal17/orgnr-peppol
 
 The package is not on PyPI.
 
+Last verified against live registries: 2026-12-31 (Enhetsregisteret, and Peppol through both DNS resolvers).
+A [weekly check](https://github.com/alasal17/orgnr-peppol/actions/workflows/live.yml) repeats it.
+
 ## Command line
 
 ```console
@@ -96,8 +99,12 @@ and the request. On a server, also block internal addresses in the outbound fire
 ```bash
 pip install -e . mypy
 python -m unittest discover tests    # no network needed
+python -m unittest tests/live.py     # known answers from the live registries
 mypy --strict src
 ```
+
+When the live check passes, set the date at the top to today. GitHub turns the weekly check off after 60 days without a
+commit in a public repository. Turn it on again under Actions.
 
 Built and maintained by [Anez](https://anez.no). Not affiliated with OpenPeppol, Digdir or Brønnøysundregistrene.
 Company data: Brønnøysundregistrene, Norwegian Licence for Open Government Data (NLOD). Code: [MIT](LICENSE).
